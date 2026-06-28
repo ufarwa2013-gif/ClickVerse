@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+.gallery{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.photo{
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+    transition:.3s;
+    background:white;
+}
+
+.photo:hover{
+    transform:translateY(-8px);
+}
+
+.photo img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.photo:hover img{
+    transform:scale(1.1);
+}
+
+.caption{
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>📸 My Photo Gallery</h1>
+<p>A beautiful collection of amazing photographs.</p>
+</header>
+
+<section class="gallery">
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=1" alt="Photo">
+<div class="caption">Beautiful Nature</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=2" alt="Photo">
+<div class="caption">Mountain View</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=3" alt="Photo">
+<div class="caption">City Lights</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=4" alt="Photo">
+<div class="caption">Ocean Waves</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=5" alt="Photo">
+<div class="caption">Forest Path</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=6" alt="Photo">
+<div class="caption">Sunset Sky</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=7" alt="Photo">
+<div class="caption">Flowers</div>
+</div>
+
+<div class="photo">
+<img src="https://picsum.photos/500/400?random=8" alt="Photo">
+<div class="caption">Adventure</div>
+</div>
+
+</section>
+
+<footer>
+© 2026 My Photo Gallery | Designed with ❤️
+</footer>
+
+</body>
+</html>
